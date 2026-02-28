@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Revision</title>
+<link rel="stylesheet" href="./css/base.css"><link rel="stylesheet" href="./css/revision.css"></head>
+<body>
+  <main class="card">
+    <h2>Revision Notes Generator</h2>
+    <input id="subject" placeholder="Subject (Physics/Chemistry/Maths)">
+    <input id="chapter" placeholder="Chapter">
+    <select id="examType"><option>JEE Main</option><option>JEE Advanced</option></select>
+    <button id="generateRevision" class="btn">Generate Notes</button>
+    <article id="revisionOutput"></article>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script src="./js/api.js"></script><script src="./js/revision.js"></script>
+</body></html>

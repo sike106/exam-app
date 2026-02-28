@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Teacher Dashboard</title>
+<link rel="stylesheet" href="./css/base.css"><link rel="stylesheet" href="./css/teacher.css"></head>
+<body>
+  <main class="grid">
+    <section class="card"><h2>Upload Question/PYQ</h2><input id="qSubject" placeholder="Subject"><input id="qChapter" placeholder="Chapter"><textarea id="qBody" placeholder="Question"></textarea><button class="btn" id="uploadQuestion">Upload</button><p id="uploadStatus"></p></section>
+    <section class="card"><h2>Student Weakness Lookup</h2><input id="studentId" placeholder="Student ID"><button class="btn" id="fetchWeakness">Fetch</button><pre id="weaknessOutput"></pre></section>
+  </main>
+<script src="./js/api.js"></script><script src="./js/teacher.js"></script>
+</body></html>
