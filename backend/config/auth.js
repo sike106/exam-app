@@ -1,0 +1,8 @@
+const jwt = require('jsonwebtoken');
+const env = require('./env');
+
+const signToken = (payload) => jwt.sign(payload, env.JWT_SECRET, { expiresIn: env.JWT_EXPIRES_IN });
+
+const verifyToken = (token) => jwt.verify(token, env.JWT_SECRET);
+
+module.exports = { signToken, verifyToken };

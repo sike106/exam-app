@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="./css/base.css"><link rel="stylesheet" href="./css/auth.css">
+</head><body>
+  <form id="signupForm" class="card auth-card">
+    <h2>Sign Up</h2>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="password" name="password" placeholder="Password" required>
+    <select name="role"><option value="student">Student</option><option value="teacher">Teacher</option><option value="admin">Admin</option></select>
+    <button class="btn" type="submit">Create Account</button>
+    <a href="/login.html">Already have account</a>
+  </form>
+  <script src="./js/api.js"></script><script src="./js/auth.js"></script>
+</body></html>
